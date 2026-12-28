@@ -980,7 +980,7 @@ a.rbk-item.is-now:hover .nm{text-decoration:underline;text-underline-offset:4px}
 .pagehead.ph-skincare::after{background:linear-gradient(-180deg,rgba(10,10,10,.30) 0%,rgba(10,10,10,.58) 100%)}
 
 /* SKINCARE HERO — Aqua 4컷 스트립 (2026-09-21)
-   상세페이지 원본(코코드메르인터내셔널/상세페이지)에서 잘라낸 실사 4컷:
+   상세페이지 원본에서 잘라낸 실사 4컷:
    제품+버블 / 분사·제형 / 사용 / 피부 위 버블. 사진은 crop·축소만, 합성 없음.
    카피 칸 = 사이트 본문 왼쪽 선 + 카피 폭. 사진이 나머지를 끝까지 채운다.   */
 .pagehead.ph-aqua{--lx:max(32px,calc((100vw - var(--max))/2 + 32px));
